@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>أرشيف برج ميراي المركزي</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="grid"></div>
+<div class="scanlines"></div>
+
+<div class="archive-container">
+
+<header>
+
+<h1>أرشيف برج ميراي المركزي</h1>
+
+<p class="subtitle">
+تم الوصول إلى خادم داخلي تابع لميراي
+</p>
+
+</header>
+
+<section id="mainMenu">
+
+<div class="warning-box">
+
+⚠ تحذير
+
+الوصول إلى الملفات السرية جريمة رقمية من الدرجة الأولى.
+
+</div>
+
+<div class="buttons">
+
+<button id="publicBtn">
+التصميم العام
+</button>
+
+<button id="secretBtn">
+ملف محمي
+</button>
+
+</div>
+
+</section>
+
+<section id="passwordSection" class="hidden">
+
+<h2>ملف مصنف: سري للغاية</h2>
+
+<p>
+يتطلب مفتاح وصول.
+</p>
+
+<input
+type="text"
+id="passwordInput"
+placeholder="أدخل مفتاح الوصول"
+/>
+
+<button id="unlockBtn">
+فتح الملف
+</button>
+
+<div id="passwordMessage"></div>
+
+</section>
+
+<section id="hackSection" class="hidden">
+
+<h2>جاري تجاوز الجدار الناري...</h2>
+
+<div class="progressContainer">
+
+<div id="hackBar"></div>
+
+</div>
+
+<div id="hackPercent">
+0%
+</div>
+
+</section>
+
+<section id="viewerSection" class="hidden">
+
+<h2 id="viewerTitle"></h2>
+
+<img
+id="archiveImage"
+src=""
+alt="ملف أرشيفي"
+/>
+
+<div id="secretNotice" class="hidden">
+
+تم حذف هذا الملف بواسطة ميراي منذ 14 سنة.
+
+<button id="notesBtn">
+
+عرض ملاحظات المهندس
+
+</button>
+
+</div>
+
+</section>
+
+<section id="notesSection" class="hidden">
+
+<h2>ملاحظات مرفقة</h2>
+
+<div class="notes">
+
+<p>
+لم يتم تضمين المستوى B6 في أي وثيقة رسمية.
+</p>
+
+<p>
+تم إلغاء جميع السجلات المتعلقة به بأمر مباشر من الإدارة العليا.
+</p>
+
+<p>
+لا أعرف ما الذي يوجد هناك بالضبط.
+</p>
+
+<p>
+كل ما أعرفه أن المخططات الأصلية كانت تتضمن ستة مستويات تحت الأرض، ثم اختفت جميع الإشارات إلى المستوى الأخير من الأرشيف خلال أقل من أسبوع.
+</p>
+
+<p>
+عندما سألت عن السبب، قيل لي إن المنطقة لم تُستكمل قط.
+</p>
+
+<p>
+لكن هذا غير صحيح.
+</p>
+
+<p>
+لقد رأيت مصاعد الخدمة تتجه إلى الأسفل بعد المستوى B5.
+</p>
+
+<p>
+ورأيت استهلاكاً للطاقة في ذلك القطاع يفوق استهلاك ثلاثة طوابق كاملة.
+</p>
+
+<p>
+بعد ذلك مُنعت جميع الفرق الهندسية من الوصول إلى المنطقة.
+</p>
+
+<p>
+إذا كنت تقرأ هذه الملاحظة، فهذا يعني أن الملف وصل إليك بطريقة لم تكن الإدارة تتوقعها.
+</p>
+
+<p>
+أنصحك بعدم البحث أكثر.
+</p>
+
+<p>
+بعض الأبواب أُغلقت لسبب ما.
+</p>
+
+</div>
+
+</section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
