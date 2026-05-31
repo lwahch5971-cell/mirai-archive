@@ -1,19 +1,25 @@
 <!DOCTYPE html>
 
 <html lang="ar" dir="rtl">
+
 <head>
+
 <meta charset="UTF-8">
+
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>أرشيف برج ميراي المركزي</title>
 
 <link rel="stylesheet" href="style.css">
 
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+
 </head>
 
 <body>
 
 <div class="grid"></div>
+
 <div class="scanlines"></div>
 
 <div class="archive-container">
@@ -23,7 +29,9 @@
 <h1>أرشيف برج ميراي المركزي</h1>
 
 <p class="subtitle">
+
 تم الوصول إلى خادم داخلي تابع لميراي
+
 </p>
 
 </header>
@@ -34,6 +42,8 @@
 
 ⚠ تحذير
 
+<br><br>
+
 الوصول إلى الملفات السرية جريمة رقمية من الدرجة الأولى.
 
 </div>
@@ -41,11 +51,15 @@
 <div class="buttons">
 
 <button id="publicBtn">
+
 التصميم العام
+
 </button>
 
 <button id="secretBtn">
+
 ملف محمي
+
 </button>
 
 </div>
@@ -54,10 +68,16 @@
 
 <section id="passwordSection" class="hidden">
 
-<h2>ملف مصنف: سري للغاية</h2>
+<h2>
+
+ملف مصنف: سري للغاية
+
+</h2>
 
 <p>
-يتطلب مفتاح وصول.
+
+يتطلب مفتاح وصول
+
 </p>
 
 <input
@@ -67,7 +87,9 @@ placeholder="أدخل مفتاح الوصول"
 />
 
 <button id="unlockBtn">
+
 فتح الملف
+
 </button>
 
 <div id="passwordMessage"></div>
@@ -76,7 +98,11 @@ placeholder="أدخل مفتاح الوصول"
 
 <section id="hackSection" class="hidden">
 
-<h2>جاري تجاوز الجدار الناري...</h2>
+<h2>
+
+جاري تجاوز الجدار الناري...
+
+</h2>
 
 <div class="progressContainer">
 
@@ -85,7 +111,9 @@ placeholder="أدخل مفتاح الوصول"
 </div>
 
 <div id="hackPercent">
+
 0%
+
 </div>
 
 </section>
@@ -102,7 +130,11 @@ alt="ملف أرشيفي"
 
 <div id="secretNotice" class="hidden">
 
+<p>
+
 تم حذف هذا الملف بواسطة ميراي منذ 14 سنة.
+
+</p>
 
 <button id="notesBtn">
 
@@ -116,7 +148,11 @@ alt="ملف أرشيفي"
 
 <section id="notesSection" class="hidden">
 
-<h2>ملاحظات مرفقة</h2>
+<h2>
+
+ملاحظات مرفقة
+
+</h2>
 
 <div class="notes">
 
@@ -174,7 +210,24 @@ alt="ملف أرشيفي"
 
 </div>
 
+<audio id="clickSound" preload="auto">
+<source src="sounds/click.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="deniedSound" preload="auto">
+<source src="sounds/access-denied.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="hackSound" preload="auto">
+<source src="sounds/hacking.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="grantedSound" preload="auto">
+<source src="sounds/access-granted.mp3" type="audio/mpeg">
+</audio>
+
 <script src="script.js"></script>
 
 </body>
+
 </html>
